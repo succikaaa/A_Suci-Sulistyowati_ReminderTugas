@@ -121,7 +121,7 @@ class _HomeScreenState extends State<HomeScreen>
                         ),
                         const SizedBox(height: 6),
                         const Text(
-                          'Tugas Saya',
+                          'Tugas Suci Sulistyowati',
                           style: TextStyle(
                             color: Colors.white,
                             fontSize: 28,
